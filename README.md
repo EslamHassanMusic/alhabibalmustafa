@@ -1,2 +1,0 @@
-# alhabibalmustafa
-alhabibalmustafa managment system
